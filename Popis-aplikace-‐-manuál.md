@@ -34,7 +34,7 @@ Stránka zobrazuje počty dopisů v čase a pod grafem tabulku jednotlivých dop
 
 ### Mapa (`/map`)
 
-![Mapa míst a spojnic korespondence v katalogu TGM](docs/screenshots/map.png)
+![Mapa míst a spojnic korespondence v katalogu TGM](https://github.com/LIBCAS/NETLET-Analysis-and-Visualization/blob/main/src/main/client/docs/screenshots/map.png)
 
 *Na mapových snímcích nejsou dostupné podkladové dlaždice; značky a trasy zůstávají viditelné.*
 
@@ -42,7 +42,7 @@ Mapa ukazuje místa spojená s korespondencí a spojnice mezi místy odeslání 
 
 ### Alternativní mapa (`/map-view`)
 
-![Alternativní mapa s dopisovými trasami v katalogu TGM](docs/screenshots/map-view.png)
+![Alternativní mapa s dopisovými trasami v katalogu TGM](https://github.com/LIBCAS/NETLET-Analysis-and-Visualization/blob/main/src/main/client/docs/screenshots/map-view.png)
 
 Tato stránka nabízí další mapové zobrazení dostupné přímou adresou. Místa jsou vyznačena body a dopisové trasy křivkami. Kliknutí na bod ukáže počty dopisů z daného místa a do něj; kliknutí na křivku zobrazí přehled dopisů na trase. V levém panelu jsou filtry a seznamy adresátů a zmíněných osob, jejichž výběrem lze zvýraznit související trasy. Časový graf omezuje období zobrazení.
 
