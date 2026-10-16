@@ -22,13 +22,13 @@ Výběr katalogů a filtrů se promítá do adresy stránky. Odkaz na aktuální
 
 ### Úvodní stránka (`/` a `/home`)
 
-![Úvodní stránka s vyhledávacím formulářem a kartami vizualizací](../blob/main/src/main/client/docs/screenshots/home.png)
+![Úvodní stránka s vyhledávacím formulářem a kartami vizualizací](https://github.com/LIBCAS/NETLET-Analysis-and-Visualization/blob/main/src/main/client/docs/screenshots/home.png)
 
 Úvodní stránka obsahuje vyhledávací formulář a karty dostupných vizualizací. Slouží k vytvoření výchozího výběru katalogů, dat, osob, míst, klíčových slov a jazyků. Po odeslání vyhledávání se otevře **Časová osa**. Volbou karty přejdete přímo na vybranou vizualizaci.
 
 ### Časová osa (`/timeline`)
 
-![Časová osa s ročním grafem a tabulkou dopisů v katalogu TGM](../blob/main/src/main/client/docs/screenshots/timeline.png)
+![Časová osa s ročním grafem a tabulkou dopisů v katalogu TGM](https://github.com/LIBCAS/NETLET-Analysis-and-Visualization/blob/main/src/main/client/docs/screenshots/timeline.png)
 
 Stránka zobrazuje počty dopisů v čase a pod grafem tabulku jednotlivých dopisů. Přepínačem **křivka / sloupce** změníte podobu grafu; volba **dva grafy** zobrazí oddělené grafy. Časový výřez lze upravit přímo v grafu. Tabulka má stránkování a obsahuje katalog, autora, adresáta, místa odeslání a určení i datum. Jména a místa vedou na jejich detaily. Ikona informací otevře detail dopisu, ikona šipky jeho záznam v HIKO.
 
