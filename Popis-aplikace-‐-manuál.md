@@ -28,7 +28,7 @@ Výběr katalogů a filtrů se promítá do adresy stránky. Odkaz na aktuální
 
 ### Časová osa (`/timeline`)
 
-![Časová osa s ročním grafem a tabulkou dopisů v katalogu TGM](blob/main/src/main/client/docs/screenshots/timeline.png)
+![Časová osa s ročním grafem a tabulkou dopisů v katalogu TGM](../../blob/main/src/main/client/docs/screenshots/timeline.png)
 
 Stránka zobrazuje počty dopisů v čase a pod grafem tabulku jednotlivých dopisů. Přepínačem **křivka / sloupce** změníte podobu grafu; volba **dva grafy** zobrazí oddělené grafy. Časový výřez lze upravit přímo v grafu. Tabulka má stránkování a obsahuje katalog, autora, adresáta, místa odeslání a určení i datum. Jména a místa vedou na jejich detaily. Ikona informací otevře detail dopisu, ikona šipky jeho záznam v HIKO.
 
