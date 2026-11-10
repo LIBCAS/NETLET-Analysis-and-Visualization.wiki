@@ -23,11 +23,6 @@ Výběr katalogů a filtrů se promítá do adresy stránky. Odkaz na aktuální
 ### Úvodní stránka (`/` a `/home`)
 
 <img width="1437" height="886" alt="image" src="https://github.com/user-attachments/assets/2b24721e-6ddb-4014-9605-0c91a02fa76c" />
-![Úvodní stránka s vyhledávacím formulářem a kartami vizualizací]
-<img width="1437" height="886" alt="image" src="https://github.com/user-attachments/assets/2b24721e-6ddb-4014-9605-0c91a02fa76c" />
-
-
-(https://github.com/LIBCAS/NETLET-Analysis-and-Visualization/blob/main/src/main/client/docs/screenshots/home.png)
 
 Úvodní stránka obsahuje vyhledávací formulář a karty dostupných vizualizací. Slouží k vytvoření výchozího výběru katalogů, dat, osob, míst, klíčových slov a jazyků. Po odeslání vyhledávání se otevře **Časová osa**. Volbou karty přejdete přímo na vybranou vizualizaci.
 
