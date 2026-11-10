@@ -41,13 +41,8 @@ Stránka zobrazuje počty dopisů v čase a pod grafem tabulku jednotlivých dop
 
 Mapa ukazuje místa spojená s korespondencí a spojnice mezi místy odeslání a určení. Velikost značek odpovídá počtu záznamů podle legendy na stránce. Volbou **Zobrazit spojnice** lze spojnice skrýt nebo znovu ukázat. Kliknutí na místo nebo spojnici otevře panel s odpovídajícími dopisy; z něj lze přejít na detail dopisu. Výběr v levém panelu a časový graf omezují zobrazená data. Mapu lze přibližovat a posouvat.
 
-### Alternativní mapa (`/map-view`)
-
-![Alternativní mapa s dopisovými trasami v katalogu TGM](https://github.com/LIBCAS/NETLET-Analysis-and-Visualization/blob/main/src/main/client/docs/screenshots/map-view.png)
-
-Tato stránka nabízí další mapové zobrazení dostupné přímou adresou. Místa jsou vyznačena body a dopisové trasy křivkami. Kliknutí na bod ukáže počty dopisů z daného místa a do něj; kliknutí na křivku zobrazí přehled dopisů na trase. V levém panelu jsou filtry a seznamy adresátů a zmíněných osob, jejichž výběrem lze zvýraznit související trasy. Časový graf omezuje období zobrazení.
-
 ### Vztahy mezi osobami (`/identities`)
+<img alt="identities" src="https://github.com/user-attachments/assets/f8e02209-55cb-44eb-92c2-168461021b08" />
 
 Síťový graf ukazuje vazby mezi autory, adresáty a zmíněnými osobami. Výběr katalogů, filtrů a období mění rozsah sítě. Kliknutí na uzel osoby otevře související přehled korespondence; na detail jednotlivého dopisu lze přejít z informačního panelu. Najetí na položku v levém panelu pomáhá příslušnou osobu v grafu zvýraznit.
 
