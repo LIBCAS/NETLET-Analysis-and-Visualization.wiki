@@ -22,36 +22,36 @@ Výběr katalogů a filtrů se promítá do adresy stránky. Odkaz na aktuální
 
 ### Úvodní stránka (`/` a `/home`)
 
-<img width="800" alt="home" src="https://github.com/user-attachments/assets/bfda8faa-e264-4f27-a994-fda9e3b055f2" />
+<img width="900" alt="home" src="https://github.com/user-attachments/assets/bfda8faa-e264-4f27-a994-fda9e3b055f2" />
 
 Úvodní stránka obsahuje vyhledávací formulář a karty dostupných vizualizací. Slouží k vytvoření výchozího výběru katalogů, dat, osob, míst, klíčových slov a jazyků. Po odeslání vyhledávání se otevře **Časová osa**. Volbou karty přejdete přímo na vybranou vizualizaci.
 
 ### Časová osa (`/timeline`)
 
-<img alt="timeline" src="https://github.com/user-attachments/assets/4f9abaa5-6c39-422f-bb88-d19a432b8c98" />
+<img width="900" alt="timeline" src="https://github.com/user-attachments/assets/4f9abaa5-6c39-422f-bb88-d19a432b8c98" />
 
 Stránka zobrazuje počty dopisů v čase a pod grafem tabulku jednotlivých dopisů. Přepínačem **křivka / sloupce** změníte podobu grafu; volba **dva grafy** zobrazí oddělené grafy. Časový výřez lze upravit přímo v grafu. Tabulka má stránkování a obsahuje katalog, autora, adresáta, místa odeslání a určení i datum. Jména a místa vedou na jejich detaily. Ikona informací otevře detail dopisu, ikona šipky jeho záznam v HIKO.
 
 ### Mapa (`/map`)
 
-<img width="1363" height="1375" alt="map" src="https://github.com/user-attachments/assets/fae81315-dc68-40be-9c19-92a7fa6bf60f" />
+<img width="900" alt="map" src="https://github.com/user-attachments/assets/fae81315-dc68-40be-9c19-92a7fa6bf60f" />
 
 *Na mapových snímcích nejsou dostupné podkladové dlaždice; značky a trasy zůstávají viditelné.*
 
 Mapa ukazuje místa spojená s korespondencí a spojnice mezi místy odeslání a určení. Velikost značek odpovídá počtu záznamů podle legendy na stránce. Volbou **Zobrazit spojnice** lze spojnice skrýt nebo znovu ukázat. Kliknutí na místo nebo spojnici otevře panel s odpovídajícími dopisy; z něj lze přejít na detail dopisu. Výběr v levém panelu a časový graf omezují zobrazená data. Mapu lze přibližovat a posouvat.
 
 ### Vztahy mezi osobami (`/identities`)
-<img alt="identities" src="https://github.com/user-attachments/assets/f8e02209-55cb-44eb-92c2-168461021b08" />
+<img width="900" alt="identities" src="https://github.com/user-attachments/assets/f8e02209-55cb-44eb-92c2-168461021b08" />
 
 Síťový graf ukazuje vazby mezi autory, adresáty a zmíněnými osobami. Výběr katalogů, filtrů a období mění rozsah sítě. Kliknutí na uzel osoby otevře související přehled korespondence; na detail jednotlivého dopisu lze přejít z informačního panelu. Najetí na položku v levém panelu pomáhá příslušnou osobu v grafu zvýraznit.
 
 ### Centralita (`/centrality`)
-<img width="1413" height="1193" alt="centrality" src="https://github.com/user-attachments/assets/2195b171-dad2-4d89-8db0-8f02a0b456d2" />
+<img width="900" alt="centrality" src="https://github.com/user-attachments/assets/2195b171-dad2-4d89-8db0-8f02a0b456d2" />
 
 Síťový graf slouží ke zkoumání postavení osob v korespondenční síti. Filtry a časový graf umožňují omezit zkoumané dopisy. Volba **Včetně hlavních aktérů** mění zahrnutí hlavních osob daných katalogů. Volba **Zobrazit všechna jména** upravuje zobrazení popisků v grafu. Kliknutím na uzel otevřete údaje o příslušné osobě a jejích dopisech.
 
 ### Vztah mezi dvěma sítěmi (`/relation`)
-<img width="1413" height="1170" alt="relation" src="https://github.com/user-attachments/assets/49954077-bb2b-4fcf-b2b6-066c438cb00b" />
+<img width="900" alt="relation" src="https://github.com/user-attachments/assets/49954077-bb2b-4fcf-b2b6-066c438cb00b" />
 
 Stránka porovnává korespondenční sítě dvou katalogů. V levém panelu **Katalogy pro porovnání** vyberte další katalog; nedostupné kombinace jsou neaktivní. Časové rozmezí a další filtry mění zobrazené vztahy. Volby **Včetně hlavních aktérů** a **Zobrazit všechna jména** upravují síťový graf. Kliknutí na uzel zobrazí související dopisy v informačním panelu.
 
