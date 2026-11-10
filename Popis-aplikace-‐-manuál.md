@@ -36,9 +36,11 @@ Stránka zobrazuje počty dopisů v čase a pod grafem tabulku jednotlivých dop
 
 <img width="900" alt="map" src="https://github.com/user-attachments/assets/fae81315-dc68-40be-9c19-92a7fa6bf60f" />
 
-*Na mapových snímcích nejsou dostupné podkladové dlaždice; značky a trasy zůstávají viditelné.*
-
 Mapa ukazuje místa spojená s korespondencí a spojnice mezi místy odeslání a určení. Velikost značek odpovídá počtu záznamů podle legendy na stránce. Volbou **Zobrazit spojnice** lze spojnice skrýt nebo znovu ukázat. Kliknutí na místo nebo spojnici otevře panel s odpovídajícími dopisy; z něj lze přejít na detail dopisu. Výběr v levém panelu a časový graf omezují zobrazená data. Mapu lze přibližovat a posouvat.
+
+
+<img width="1061" height="646" alt="image" src="https://github.com/user-attachments/assets/6760214b-ecd5-47d7-b499-e66a8c2ab8b5" />
+
 
 ### Vztahy mezi osobami (`/identities`)
 <img width="900" alt="identities" src="https://github.com/user-attachments/assets/f8e02209-55cb-44eb-92c2-168461021b08" />
@@ -56,14 +58,17 @@ Síťový graf slouží ke zkoumání postavení osob v korespondenční síti. 
 Stránka porovnává korespondenční sítě dvou katalogů. V levém panelu **Katalogy pro porovnání** vyberte další katalog; nedostupné kombinace jsou neaktivní. Časové rozmezí a další filtry mění zobrazené vztahy. Volby **Včetně hlavních aktérů** a **Zobrazit všechna jména** upravují síťový graf. Kliknutí na uzel zobrazí související dopisy v informačním panelu.
 
 ### Profese (`/professions`)
+<img width="900" alt="professions" src="https://github.com/user-attachments/assets/197a483e-ac44-4ba7-b989-d551e737eb3b" />
 
 Stránka porovnává profesní skupiny osob v korespondenci. Dva kruhové grafy ukazují rozdělení profesí podle počtu dopisů a podle počtu osob; síťový graf zobrazuje vztahy mezi profesními skupinami. V části **Zobrazit identity** určíte, zda se mají započítat autoři, adresáti, nebo obě skupiny. Výběr katalogů, filtrů a období aktualizuje grafy.
 
 ### Klíčová slova (`/keywords`)
+<img width="900" alt="keywords" src="https://github.com/user-attachments/assets/9c23c8b8-47d2-4fa0-8cc9-5c3ce80bebcd" />
 
 Stránka zobrazuje témata korespondence. Kruhový graf ukazuje rozdělení klíčových slov a další grafy jejich vazby na autory a adresáty. V části **Zobrazit identity** lze obě skupiny zapnout nebo vypnout. Filtry v levém panelu a výběr období mění zobrazené výsledky.
 
 ### Období (`/periods`)
+<img width="900" alt="periods" src="https://github.com/user-attachments/assets/679cb760-d49c-4356-b99d-8a6f0c6a548e" />
 
 Stránka porovnává klíčová slova a profese ve třech obdobích. Pro každé období se v grafech zobrazuje samostatné rozdělení. V levém panelu lze navíc zaškrtnout konkrétní klíčová slova a tím srovnání zúžit. K dispozici jsou také běžné filtry a časový výběr.
 
