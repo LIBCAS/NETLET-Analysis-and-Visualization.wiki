@@ -22,7 +22,7 @@ Výběr katalogů a filtrů se promítá do adresy stránky. Odkaz na aktuální
 
 ### Úvodní stránka (`/` a `/home`)
 
-<img alt="home" src="https://github.com/user-attachments/assets/bfda8faa-e264-4f27-a994-fda9e3b055f2" />
+<img width="800" alt="home" src="https://github.com/user-attachments/assets/bfda8faa-e264-4f27-a994-fda9e3b055f2" />
 
 Úvodní stránka obsahuje vyhledávací formulář a karty dostupných vizualizací. Slouží k vytvoření výchozího výběru katalogů, dat, osob, míst, klíčových slov a jazyků. Po odeslání vyhledávání se otevře **Časová osa**. Volbou karty přejdete přímo na vybranou vizualizaci.
 
