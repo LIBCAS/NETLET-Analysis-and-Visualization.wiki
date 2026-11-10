@@ -22,14 +22,14 @@ Výběr katalogů a filtrů se promítá do adresy stránky. Odkaz na aktuální
 
 ### Úvodní stránka (`/` a `/home`)
 
-<img alt="home" src="https://github.com/user-attachments/assets/2b24721e-6ddb-4014-9605-0c91a02fa76c" />
+<img alt="home" src="https://github.com/user-attachments/assets/bfda8faa-e264-4f27-a994-fda9e3b055f2" />
 
 Úvodní stránka obsahuje vyhledávací formulář a karty dostupných vizualizací. Slouží k vytvoření výchozího výběru katalogů, dat, osob, míst, klíčových slov a jazyků. Po odeslání vyhledávání se otevře **Časová osa**. Volbou karty přejdete přímo na vybranou vizualizaci.
 <img width="1425" height="1700" alt="timeline" src="https://github.com/user-attachments/assets/bfda8faa-e264-4f27-a994-fda9e3b055f2" />
 
 ### Časová osa (`/timeline`)
 
-<img alt="timeline" src="https://github.com/user-attachments/assets/bfda8faa-e264-4f27-a994-fda9e3b055f2" />
+<img alt="timeline" src="https://github.com/user-attachments/assets/4f9abaa5-6c39-422f-bb88-d19a432b8c98" />
 
 Stránka zobrazuje počty dopisů v čase a pod grafem tabulku jednotlivých dopisů. Přepínačem **křivka / sloupce** změníte podobu grafu; volba **dva grafy** zobrazí oddělené grafy. Časový výřez lze upravit přímo v grafu. Tabulka má stránkování a obsahuje katalog, autora, adresáta, místa odeslání a určení i datum. Jména a místa vedou na jejich detaily. Ikona informací otevře detail dopisu, ikona šipky jeho záznam v HIKO.
 
