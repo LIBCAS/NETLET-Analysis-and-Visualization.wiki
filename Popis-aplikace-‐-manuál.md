@@ -25,7 +25,6 @@ Výběr katalogů a filtrů se promítá do adresy stránky. Odkaz na aktuální
 <img alt="home" src="https://github.com/user-attachments/assets/bfda8faa-e264-4f27-a994-fda9e3b055f2" />
 
 Úvodní stránka obsahuje vyhledávací formulář a karty dostupných vizualizací. Slouží k vytvoření výchozího výběru katalogů, dat, osob, míst, klíčových slov a jazyků. Po odeslání vyhledávání se otevře **Časová osa**. Volbou karty přejdete přímo na vybranou vizualizaci.
-<img width="1425" height="1700" alt="timeline" src="https://github.com/user-attachments/assets/bfda8faa-e264-4f27-a994-fda9e3b055f2" />
 
 ### Časová osa (`/timeline`)
 
@@ -35,7 +34,8 @@ Stránka zobrazuje počty dopisů v čase a pod grafem tabulku jednotlivých dop
 
 ### Mapa (`/map`)
 
-![Mapa míst a spojnic korespondence v katalogu TGM](https://github.com/LIBCAS/NETLET-Analysis-and-Visualization/blob/main/src/main/client/docs/screenshots/map.png)
+<img width="1363" height="1375" alt="map" src="https://github.com/user-attachments/assets/fae81315-dc68-40be-9c19-92a7fa6bf60f" />
+
 
 *Na mapových snímcích nejsou dostupné podkladové dlaždice; značky a trasy zůstávají viditelné.*
 
