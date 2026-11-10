@@ -73,18 +73,22 @@ Stránka zobrazuje témata korespondence. Kruhový graf ukazuje rozdělení klí
 Stránka porovnává klíčová slova a profese ve třech obdobích. Pro každé období se v grafech zobrazuje samostatné rozdělení. V levém panelu lze navíc zaškrtnout konkrétní klíčová slova a tím srovnání zúžit. K dispozici jsou také běžné filtry a časový výběr.
 
 ### Detail katalogu (`/catalog/:id`)
+<img width="900" alt="catalog_tgm" src="https://github.com/user-attachments/assets/d8d57e5c-a7df-42d4-a853-5998505574ed" />
 
 Detail uvádí počet dopisů a počty autorů, adresátů a zmíněných osob v katalogu. Graf ukazuje rozložení korespondence v čase. V části **Korespondence** lze vybrat hlavní osobu a sledovat její časový přehled. Ikona lupy u počtu dopisů otevře časovou osu omezenou na daný katalog.
 
 ### Detail dopisu (`/letter/:id`)
+<img width="900" alt="letter_tgm_492" src="https://github.com/user-attachments/assets/eefc3d32-2ffb-41f4-aa07-790ecde2a627" />
 
 Detail dopisu sdružuje datum, autory, adresáty, zmíněné osoby, místa odeslání a určení a mapu. Následují údaje o obsahu, například klíčová slova, jazyky, incipit, explicit, abstrakt a dostupný text. Sekce **Repozitáře a verze** uvádí údaje o dochovaných kopiích a jejich uložení, pokud jsou v záznamu vyplněny. Kliknutím na jméno nebo místo otevřete příslušný detail.
 
-### Detail osoby (`/identity/:id`)
+### Detail osoby/instituce (`/identity/:id`)
+<img width="900" alt="identity_global_49538" src="https://github.com/user-attachments/assets/f2ec9bbb-114c-4412-84bf-cc0f4a3a67cd" />
 
 Stránka uvádí základní údaje o osobě, její profese a počty dopisů podle role autora, adresáta nebo zmíněné osoby. Grafy ukazují vývoj v čase, zastoupení katalogů a nejčastější korespondenční partnery. Výběrem partnera v grafu lze zobrazit časový průběh vzájemné korespondence.
 
 ### Detail místa (`/place/:id`)
+<img width="900" alt="place_global_74" src="https://github.com/user-attachments/assets/fc00250f-5e80-4dcd-907a-918feefe2d87" />
 
 Stránka ukazuje název místa, jeho souřadnice, mapu a počty dopisů spojených s místem. Počty jsou rozděleny na dopisy odeslané z místa, doručené do místa a dopisy, v nichž je místo zmíněno. Pokud má záznam identifikátor GeoNames, je k dispozici odkaz na tuto službu.
 
