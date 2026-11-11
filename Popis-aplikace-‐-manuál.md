@@ -8,13 +8,35 @@ Aplikace slouží k prohlížení a porovnávání katalogů historické korespo
 2. Podle potřeby vyplňte další podmínky: období **Od** a **Do**, osobu, místo, klíčové slovo nebo jazyk. U polí s nabídkou vyberte odpovídající položku.
 3. Tlačítkem s ikonou lupy otevřete výsledky na časové ose. Tlačítko **View** na kartě otevře zvolený typ vizualizace s nastaveným výběrem.
 
-Na stránkách vizualizací se v horní liště přes **Typy zobrazení** přepíná mezi dostupnými pohledy. Vpravo lze změnit jazyk rozhraní. Logo vede zpět na úvodní stránku. Karty bez aktivního tlačítka **View** zatím neotevírají samostatnou stránku.
+Karty bez aktivního tlačítka **View** zatím neotevírají samostatnou stránku.
+
+### Navigační lišta
+
+Navigační lišta v horní části aplikace slouží k přechodu mezi stránkami a ke změně jazyka:
+
+- Kliknutím na logo **NETLET** se vrátíte na úvodní stránku.
+- Nabídka **Typy zobrazení** se zobrazuje na stránkách vizualizací. Vyberte v ní požadovaný pohled; aktuálně otevřený pohled je označen. Při přechodu se zachová výběr katalogů a filtrů.
+- Odkaz **Projekt NETLET** je na úvodní stránce a otevře web projektu v nové kartě. **Nápověda** otevře tento manuál v nové kartě.
+- Tlačítky **CS / EN** přepnete jazyk rozhraní mezi češtinou a angličtinou. Aktivní jazyk je zvýrazněn.
+
+Na užším displeji otevřete položky navigace tlačítkem s ikonou nabídky. Stejným tlačítkem nebo klávesou **Esc** nabídku zavřete.
 
 ### Společné ovládání vizualizací
 
-V levém panelu se vybírají katalogy a zpřesňují výsledky. Zaškrtnutím katalogu jej přidáte do výběru nebo odeberete; **Vybrat všechny** změní výběr hromadně. Skupiny filtrů lze rozbalit a jejich položky vyhledat zadáním části názvu. Kliknutí na položku ji použije jako filtr. Ikona zákazu položku vyloučí. Použité podmínky jsou uvedeny v části **Vybrané filtry**; kliknutím na položku ji odstraníte. Číslo v závorce vyjadřuje počet odpovídajících záznamů.
+V levém panelu se vybírají katalogy a zpřesňují výsledky pomocí facetů. Hranici mezi panelem a obsahem lze na stránkách s děleným rozložením přetáhnout.
 
-Nad většinou vizualizací je graf s počty dopisů podle roku. Kliknutím na rok vyberete jeden rok, tažením přes graf vymezíte delší období. Výběr můžete zrušit ovládacím prvkem grafu. Změna období upraví související výsledky. Hranici mezi panelem filtrů a obsahem lze na stránkách s děleným rozložením přetáhnout.
+#### Používání facetů
+
+Facety jsou skupiny filtrů, například **Autoři**, **Adresáti**, **Místa odeslání**, **Klíčová slova** nebo **Jazyky**. Skupinu rozbalíte kliknutím na její záhlaví. Dostupné skupiny se mohou podle zvoleného pohledu lišit.
+
+1. V části **Katalogy** zaškrtněte katalogy, které chcete zahrnout. Volba **Vybrat všechny** změní výběr všech katalogů najednou.
+2. Rozbalte požadovanou skupinu facetů. Do vyhledávacího pole můžete zadat část názvu; seznam hodnot se tím zúží. Vyhledávání funguje i bez diakritiky.
+3. Kliknutím na hodnotu ji zahrnete do filtru. Chcete-li naopak dopisy s danou hodnotou vyloučit, použijte ikonu zákazu vedle ní. Číslo u hodnoty udává počet odpovídajících záznamů.
+4. Aktivní podmínky najdete v části **Vybrané filtry**. Jednotlivou podmínku odstraníte kliknutím na její řádek s ikonou koše. Výsledky a vizualizace se po změně výběru aktualizují.
+
+U autorů a adresátů lze ikonou osoby filtrovat zvolenou osobu bez ohledu na to, zda je autorem, nebo adresátem. Některé skupiny mají vnořené podskupiny; kliknutím na název podskupiny vyberete celou její hodnotu, zatímco položky uvnitř lze vybírat jednotlivě.
+
+Nad většinou vizualizací je graf s počty dopisů podle roku. Kliknutím na rok vyberete jeden rok, tažením přes graf vymezíte delší období. Výběr můžete zrušit ovládacím prvkem grafu. Změna období upraví související výsledky.
 
 Výběr katalogů a filtrů se promítá do adresy stránky. Odkaz na aktuální zobrazení proto můžete zkopírovat z adresního řádku prohlížeče.
 
@@ -30,7 +52,13 @@ Výběr katalogů a filtrů se promítá do adresy stránky. Odkaz na aktuální
 
 <img width="900" alt="timeline" src="https://github.com/user-attachments/assets/4f9abaa5-6c39-422f-bb88-d19a432b8c98" />
 
-Stránka zobrazuje počty dopisů v čase a pod grafem tabulku jednotlivých dopisů. Přepínačem **křivka / sloupce** změníte podobu grafu; volba **dva grafy** zobrazí oddělené grafy. Časový výřez lze upravit přímo v grafu. Tabulka má stránkování a obsahuje katalog, autora, adresáta, místa odeslání a určení i datum. Jména a místa vedou na jejich detaily. Ikona informací otevře detail dopisu, ikona šipky jeho záznam v HIKO.
+Stránka zobrazuje počty dopisů v čase a pod grafem tabulku jednotlivých dopisů. Přepínačem **křivka / sloupce** změníte podobu grafu; volba **dva grafy** zobrazí oddělené grafy. Časový výřez lze upravit přímo v grafu.
+
+#### Tabulka výsledků
+
+Nad tabulkou se zobrazuje vybrané období a celkový počet nalezených dopisů. Řádky odpovídají zvoleným katalogům, aktivním facetům a časovému výřezu v grafu. Každý řádek obsahuje identifikátor dopisu, katalog, autora, adresáta, místo odeslání, místo určení a datum. Pokud datum není k dispozici, zobrazí se v jeho sloupci výstražná ikona.
+
+Kliknutím na název katalogu, jméno nebo místo otevřete příslušný detail. Ikona informací na konci řádku otevře detail dopisu; ikona šipky otevře jeho záznam v HIKO. Stránkováním nad tabulkou přejdete na další výsledky a můžete zvolit zobrazení 10, 25 nebo 100 dopisů na stránku.
 
 ### Mapa (`/map`)
 
@@ -40,6 +68,8 @@ Mapa ukazuje místa spojená s korespondencí a spojnice mezi místy odeslání 
 
 
 <img width="1061" height="646" alt="image" src="https://github.com/user-attachments/assets/6760214b-ecd5-47d7-b499-e66a8c2ab8b5" />
+
+Volba **Zobrazení státních hranic podle roku** zapíná panel s dostupnými roky v pravém horním rohu mapy. Kliknutím na rok zobrazíte státní hranice pro zvolený rok jako vrstvu nad mapou; vybraný rok je zvýrazněn. Opětovným kliknutím na stejný rok vrstvu skryjete. Zrušením zaškrtnutí volby skryjete celý panel i zobrazené hranice. Nabídka roků se přizpůsobuje časovému výběru v grafu.
 
 
 ### Vztahy mezi osobami (`/identities`)
