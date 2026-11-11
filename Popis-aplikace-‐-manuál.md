@@ -102,6 +102,12 @@ Stránka zobrazuje témata korespondence. Kruhový graf ukazuje rozdělení klí
 
 Stránka porovnává klíčová slova a profese ve třech obdobích. Pro každé období se v grafech zobrazuje samostatné rozdělení. V levém panelu lze navíc zaškrtnout konkrétní klíčová slova a tím srovnání zúžit. K dispozici jsou také běžné filtry a časový výběr.
 
+### Dynamika korespondenčních souborů (`/catalogs`)
+
+Stránka porovnává vývoj počtu dopisů v jednotlivých katalozích podle roku. Každý katalog má v čárovém grafu vlastní křivku a jeho název je uveden v legendě. Po najetí na graf se zobrazí přesné počty dopisů pro daný rok. Posuvníkem pod grafem můžete zúžit nebo posunout zobrazený časový úsek.
+
+Facety v levém panelu umožňují omezit porovnání například podle autora, adresáta, místa, profese, klíčového slova nebo jazyka. Po změně filtru se křivky přepočítají. Výběr katalogů se na této stránce v levém panelu nezobrazuje, protože graf slouží k jejich vzájemnému porovnání.
+
 ### Detail katalogu (`/catalog/:id`)
 <img width="900" alt="catalog_tgm" src="https://github.com/user-attachments/assets/d8d57e5c-a7df-42d4-a853-5998505574ed" />
 
