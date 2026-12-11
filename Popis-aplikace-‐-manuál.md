@@ -50,9 +50,12 @@ Výběr katalogů a filtrů se promítá do adresy stránky. Odkaz na aktuální
 
 ### Časová osa (`/timeline`)
 
-<img width="900" alt="timeline" src="https://github.com/user-attachments/assets/4f9abaa5-6c39-422f-bb88-d19a432b8c98" />
+<img width="900" alt="timeline" src="https://github.com/user-attachments/assets/c2c266cf-2345-4a75-b5cb-1de4d69db780" />
 
-Stránka zobrazuje počty dopisů v čase a pod grafem tabulku jednotlivých dopisů. Přepínačem **křivka / sloupce** změníte podobu grafu; volba **dva grafy** zobrazí oddělené grafy. Časový výřez lze upravit přímo v grafu.
+
+Strán
+<img width="1742" height="1384" alt="timeline" src="https://github.com/user-attachments/assets/c2c266cf-2345-4a75-b5cb-1de4d69db780" />
+ka zobrazuje počty dopisů v čase a pod grafem tabulku jednotlivých dopisů. Přepínačem **křivka / sloupce** změníte podobu grafu; volba **dva grafy** zobrazí oddělené grafy. Časový výřez lze upravit přímo v grafu.
 
 #### Tabulka výsledků
 
