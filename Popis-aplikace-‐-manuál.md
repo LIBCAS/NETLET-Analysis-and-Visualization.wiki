@@ -27,7 +27,7 @@ V levém panelu se vybírají katalogy a zpřesňují výsledky pomocí facetů.
 
 #### Používání facetů
 
-Facety jsou skupiny filtrů, například **Autoři**, **Adresáti**, **Místa odeslání**, **Klíčová slova** nebo **Jazyky**. Skupinu rozbalíte kliknutím na její záhlaví. Dostupné skupiny se mohou podle zvoleného pohledu lišit.
+Facety jsou skupiny filtrů v levém sloupci obrazovek zobrazení, například **Autoři**, **Adresáti**, **Místa odeslání**, **Klíčová slova** nebo **Jazyky**. Skupinu rozbalíte kliknutím na její záhlaví. Dostupné skupiny se mohou podle zvoleného pohledu lišit.
 
 1. V části **Katalogy** zaškrtněte katalogy, které chcete zahrnout. Volba **Vybrat všechny** změní výběr všech katalogů najednou.
 2. Rozbalte požadovanou skupinu facetů. Do vyhledávacího pole můžete zadat část názvu; seznam hodnot se tím zúží. Vyhledávání funguje i bez diakritiky.
