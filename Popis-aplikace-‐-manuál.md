@@ -16,7 +16,8 @@ Navigační lišta v horní části aplikace slouží k přechodu mezi stránkam
 
 - Kliknutím na logo **NETLET** se vrátíte na úvodní stránku.
 - Nabídka **Typy zobrazení** se zobrazuje na stránkách vizualizací. Vyberte v ní požadovaný pohled; aktuálně otevřený pohled je označen. Při přechodu se zachová výběr katalogů a filtrů.
-- Odkaz **Projekt NETLET** je na úvodní stránce a otevře web projektu v nové kartě. **Nápověda** otevře tento manuál v nové kartě.
+- Odkaz **Projekt NETLET** je na úvodní stránce a otevře web projektu na nové kartě.
+- **Nápověda** otevře tento manuál na nové kartě.
 - Tlačítky **CS / EN** přepnete jazyk rozhraní mezi češtinou a angličtinou. Aktivní jazyk je zvýrazněn.
 
 Na užším displeji otevřete položky navigace tlačítkem s ikonou nabídky. Stejným tlačítkem nebo klávesou **Esc** nabídku zavřete.
@@ -52,10 +53,7 @@ Výběr katalogů a filtrů se promítá do adresy stránky. Odkaz na aktuální
 
 <img width="900" alt="timeline" src="https://github.com/user-attachments/assets/c2c266cf-2345-4a75-b5cb-1de4d69db780" />
 
-
-Strán
-<img width="1742" height="1384" alt="timeline" src="https://github.com/user-attachments/assets/c2c266cf-2345-4a75-b5cb-1de4d69db780" />
-ka zobrazuje počty dopisů v čase a pod grafem tabulku jednotlivých dopisů. Přepínačem **křivka / sloupce** změníte podobu grafu; volba **dva grafy** zobrazí oddělené grafy. Časový výřez lze upravit přímo v grafu.
+Stránka zobrazuje počty dopisů v čase a pod grafem tabulku jednotlivých dopisů. Přepínačem **křivka / sloupce** změníte podobu grafu; volba **dva grafy** zobrazí oddělené grafy. Časový úsek lze upravit přímo v grafu.
 
 #### Tabulka výsledků
 
